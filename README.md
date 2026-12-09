@@ -1,2 +1,1 @@
-# Meta-Exclusive
-Update phần mềm Meta Exclusive
+PQH Desktop Client Packages
